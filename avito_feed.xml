@@ -10162,6 +10162,8 @@ CPОЧHO ПИШИTE HАМ В ЧАТ!!!
     <Description><![CDATA[Окна в наличии в Воронеже — уже готовы, забрать можно сразу, ждать изготовления не нужно. Новые, в заводской плёнке, не б/у.
 
 📋 Что есть в наличии (цена за штуку):
+• 500×500 поворотное, петли справа — 3 380 ₽
+• 800×1200 глухое — 3 970 ₽
 • 510×510 поворотно-откидное, петли справа — 4 170 ₽
 • 550×550 поворотно-откидное, левое или правое на выбор — 4 500 ₽
 • 1200×1200 глухое, два поля по 600 мм — 6 560 ₽
@@ -10194,6 +10196,118 @@ CPОЧHO ПИШИTE HАМ В ЧАТ!!!
       <Image url="https://raw.githubusercontent.com/zenkkp-dotcom/etalon-images/main/carousel10/got_all/04.jpg"/>
       <Image url="https://raw.githubusercontent.com/zenkkp-dotcom/etalon-images/main/carousel10/got_all/05.jpg"/>
       <Image url="https://raw.githubusercontent.com/zenkkp-dotcom/etalon-images/main/carousel10/got_all/06.jpg"/>
+    </Images>
+    <Promo>Manual</Promo>
+    <PromoManualOptions>
+      <Item>
+        <Bid>6</Bid>
+        <DailyLimit>200</DailyLimit>
+      </Item>
+    </PromoManualOptions>
+  </Ad>
+  <Ad>
+    <Id>EP_GOT_500POV</Id>
+    <AllowEmail>Нет</AllowEmail>
+    <ManagerName>Эталон Пласт</ManagerName>
+    <ContactPhone>+7 (473) 261-25-95</ContactPhone>
+    <ContactMethod>По телефону и в сообщениях</ContactMethod>
+    <Category>Ремонт и строительство</Category>
+    <GoodsType>Окна и балконы</GoodsType>
+    <GoodsSubType>Окна</GoodsSubType>
+    <MaterialType>Пластик</MaterialType>
+    <ProfileBrand>Другой</ProfileBrand>
+    <BusinessSubType>Поворотное</BusinessSubType>
+    <AdType>Товар от производителя</AdType>
+    <OperationType>Продам</OperationType>
+    <Condition>Новое</Condition>
+    <Availability>В наличии</Availability>
+    <Title>Окно 500х500 готовое, без монтажа, в наличии 3380₽</Title>
+    <Description><![CDATA[Маленькое открывающееся окно на дачу, в баню, туалет или подсобку — готово, забрать можно сразу. В стеклопакете 2 стекла, а не одно: теплее. Новое, в заводской плёнке, не б/у.
+
+📋 Что за окно:
+• Размер: 500×500 мм
+• Открывание: поворотное, петли справа
+• Профиль: Хагель 58, белый
+• Стеклопакет: 4-16-4 (2 стекла)
+• Цена: 3 380 ₽
+
+📦 Ещё в наличии в офисе — тоже готовые, забрать сразу:
+• 550×550 поворотно-откидное (левое или правое) — 4 500 ₽
+• 800×1200 поворотно-откидное — 7 820 ₽
+• 800×1200 глухое — 3 970 ₽
+
+💰 Монтаж не предлагаем — поэтому цена ниже: платите только за окно, без замерщика и монтажников. «Эталон Пласт», Воронеж, с 2007 года, работаем напрямую с производства.
+
+📍 Забрать: наш офис, Воронеж, Ленинский пр-т 20/1, пн–пт 9:30–18:00. Погрузка — силами покупателя.
+
+💳 Оплата — при получении в офисе. Работаем с юрлицами.
+
+➕ К окну можно заказать москитную сетку, подоконник и отлив. Нужен другой размер — изготовим под заказ: напишите размеры в чат — посчитаем сразу, срок 7–10 дней с момента оплаты заказа.
+
+💬 Напишите в чат «беру» — договоримся, когда удобно забрать. Отвечаем быстро, даже вечером.
+
+⭐ Добавьте в Избранное, чтобы не потерять.]]></Description>
+    <Price>3380</Price>
+    <Address>Воронеж, Ленинский проспект, 20/1</Address>
+    <Images>
+      <Image url="https://raw.githubusercontent.com/zenkkp-dotcom/etalon-images/main/carousel10/got_500_pov/01.jpg"/>
+      <Image url="https://raw.githubusercontent.com/zenkkp-dotcom/etalon-images/main/carousel10/got_500_pov/02.jpg"/>
+    </Images>
+    <Promo>Manual</Promo>
+    <PromoManualOptions>
+      <Item>
+        <Bid>6</Bid>
+        <DailyLimit>200</DailyLimit>
+      </Item>
+    </PromoManualOptions>
+  </Ad>
+  <Ad>
+    <Id>EP_GOT_800GL</Id>
+    <AllowEmail>Нет</AllowEmail>
+    <ManagerName>Эталон Пласт</ManagerName>
+    <ContactPhone>+7 (473) 261-25-95</ContactPhone>
+    <ContactMethod>По телефону и в сообщениях</ContactMethod>
+    <Category>Ремонт и строительство</Category>
+    <GoodsType>Окна и балконы</GoodsType>
+    <GoodsSubType>Окна</GoodsSubType>
+    <MaterialType>Пластик</MaterialType>
+    <ProfileBrand>Другой</ProfileBrand>
+    <BusinessSubType>Глухое</BusinessSubType>
+    <AdType>Товар от производителя</AdType>
+    <OperationType>Продам</OperationType>
+    <Condition>Новое</Condition>
+    <Availability>В наличии</Availability>
+    <Title>Глухое окно 800х1200 в наличии без монтажа 3970₽</Title>
+    <Description><![CDATA[Глухое окно — без створки, не открывается, поэтому почти вдвое дешевле открывающегося. Туда, где проветривать не нужно: лестница, гараж, веранда, хозпостройка, неоткрываемая часть остекления. Готово, забрать можно сразу. Новое, в заводской плёнке, не б/у.
+
+📋 Что за окно:
+• Размер: 800×1200 мм (ширина × высота)
+• Открывание: нет, глухое
+• Профиль: Хагель 58, белый
+• Стеклопакет: 4-16-4 (2 стекла)
+• Цена: 3 970 ₽
+
+📦 Ещё в наличии в офисе — тоже готовые, забрать сразу:
+• 550×550 поворотно-откидное (левое или правое) — 4 500 ₽
+• 500×500 поворотное — 3 380 ₽
+• 800×1200 поворотно-откидное — 7 820 ₽
+
+💰 Монтаж не предлагаем — поэтому цена ниже: платите только за окно, без замерщика и монтажников. «Эталон Пласт», Воронеж, с 2007 года, работаем напрямую с производства.
+
+📍 Забрать: наш офис, Воронеж, Ленинский пр-т 20/1, пн–пт 9:30–18:00. Погрузка — силами покупателя.
+
+💳 Оплата — при получении в офисе. Работаем с юрлицами.
+
+➕ К окну можно заказать подоконник и отлив. Нужно открывающееся — есть такое же 800×1200 поворотно-откидное в наличии. Другой размер изготовим под заказ: напишите размеры в чат — посчитаем сразу, срок 7–10 дней с момента оплаты заказа.
+
+💬 Напишите в чат «беру» — договоримся, когда удобно забрать. Отвечаем быстро, даже вечером.
+
+⭐ Добавьте в Избранное, чтобы не потерять.]]></Description>
+    <Price>3970</Price>
+    <Address>Воронеж, Ленинский проспект, 20/1</Address>
+    <Images>
+      <Image url="https://raw.githubusercontent.com/zenkkp-dotcom/etalon-images/main/carousel10/got_800x1200_gluh/01.jpg"/>
+      <Image url="https://raw.githubusercontent.com/zenkkp-dotcom/etalon-images/main/carousel10/got_800x1200_gluh/02.jpg"/>
     </Images>
     <Promo>Manual</Promo>
     <PromoManualOptions>
