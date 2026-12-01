@@ -11016,4 +11016,387 @@ ______
       </Item>
     </PromoManualOptions>
   </Ad>
+  <Ad>
+    <Id>EP_AZB_USMAN</Id>
+    <AllowEmail>Нет</AllowEmail>
+    <ManagerName>Эталон Пласт</ManagerName>
+    <ContactPhone>+7 (473) 261-25-95</ContactPhone>
+    <ContactMethod>По телефону и в сообщениях</ContactMethod>
+    <Category>Ремонт и строительство</Category>
+    <GoodsType>Окна и балконы</GoodsType>
+    <GoodsSubType>Окна</GoodsSubType>
+    <MaterialType>Пластик</MaterialType>
+    <ProfileBrand>Другой</ProfileBrand>
+    <BusinessSubType>Поворотно-откидное</BusinessSubType>
+    <AdType>Товар от производителя</AdType>
+    <OperationType>Продам</OperationType>
+    <Condition>Новое</Condition>
+    <Title>Пластиковые окна от завода с доставкой</Title>
+    <Description><![CDATA[Пластиковые окна напрямую с завода-изготовителя — БЕЗ МОНТАЖА
+
+( ❗❗❗ ЗАМЕРА И МОНТАЖА НЕТ — ТОЛЬКО ИЗДЕЛИЯ ❗❗❗ )
+
+Нужны окна, а монтаж сделаете сами? Не переплачивайте за установку — платите только за изделия.
+
+✅ Подойдёт, если:
+— нужен вариант дешевле установки силами оконной компании
+— есть своя монтажная бригада
+— вы прораб или частный мастер
+— устанавливаете окна самостоятельно
+
+💰 Главный наш плюс: заводская цена. «Эталон Пласт» с 2007 года отгружает окна прямо с завода — без накруток монтажных компаний, без замерщика и монтажников.
+
+▶ Профили VEKA, REHAU, KBE, Брусбокс, Хагель и Provedal (холодный алюминий) — от эконом-варианта до премиума с ламинацией.
+▶ Фурнитура Maco, Esse, Vorne, Reze.
+▶ Изготовление — 7–10 дней с момента оплаты заказа — срок называем сразу.
+
+Доставляем: Новая Усмань и район.
+(Доставка в Новую Усмань: бесплатная, от 4–5 изделий (точно подтвердит менеджер при расчёте). Одно небольшое окно отдельным рейсом не возим. В ближайшие сёла — доставить можем, условия доставки обсудим при оформлении заказа. Погрузку и разгрузку делает покупатель — возьмите помощника.)
+
+🤝 Без поездок в офис: посчитаем в чате, пришлём договор, оплата по QR-коду — и договоримся о доставке.
+
+ЧТО ПРИСЛАТЬ ДЛЯ РАСЧЁТА (звонить не обязательно):
+1️⃣ Ширина × высота
+2️⃣ Как открывается: глухое / поворотное / поворотно-откидное
+3️⃣ Сколько изделий, нужны ли подоконники и отливы
+
+💳 Предоплата — 100% при оформлении. Это не прихоть: каждое изделие завод делает под ваши размеры. Оплата закрепляет место в очереди производства, поэтому срок понятен с первого дня. До оплаты пришлём расчёт и договор — проверите без спешки.
+
+Не навязываем, не обзваниваем, не давим.
+Рассчитаем, а решать вам.
+
+Работаем с частными лицами и организациями (оплата по счёту с НДС).
+
+❤️ Сохраните объявление в Избранное, чтобы не потерять заводские цены без переплат.
+
+______
+500 × 450 глухое (Хагель 58, белое, 2 стекла) — 1 500 ₽
+Другие размеры посчитаем в чате.]]></Description>
+    <Price>1500</Price>
+    <Address>Воронежская обл., Новая Усмань</Address>
+    <Images>
+      <Image url="https://raw.githubusercontent.com/zenkkp-dotcom/etalon-images/main/blocks2/ep_azb_usman_1.jpg"/>
+      <Image url="https://raw.githubusercontent.com/zenkkp-dotcom/etalon-images/main/blocks2/ep_azb_usman_2.jpg"/>
+      <Image url="https://raw.githubusercontent.com/zenkkp-dotcom/etalon-images/main/blocks2/ep_azb_usman_3.jpg"/>
+      <Image url="https://raw.githubusercontent.com/zenkkp-dotcom/etalon-images/main/blocks2/ep_azb_usman_4.jpg"/>
+      <Image url="https://raw.githubusercontent.com/zenkkp-dotcom/etalon-images/main/blocks2/ep_azb_usman_5.jpg"/>
+      <Image url="https://raw.githubusercontent.com/zenkkp-dotcom/etalon-images/main/blocks2/ep_azb_usman_6.jpg"/>
+    </Images>
+    <Promo>Manual</Promo>
+    <PromoManualOptions>
+      <Item>
+        <Bid>5</Bid>
+        <DailyLimit>200</DailyLimit>
+      </Item>
+    </PromoManualOptions>
+  </Ad>
+
+  <Ad>
+
+
+
+    <Id>EP_C9CBC66619</Id>
+
+
+
+    <DateBegin>15.05.2026</DateBegin>
+
+
+
+    <AllowEmail>Нет</AllowEmail>
+
+
+
+    <ManagerName>Эталон Пласт</ManagerName>
+
+
+
+    <ContactPhone>+7 (473) 261-25-95</ContactPhone>
+
+
+
+    <ContactMethod>По телефону и в сообщениях</ContactMethod>
+
+
+
+    <Category>Ремонт и строительство</Category>
+
+
+
+    <GoodsType>Окна и балконы</GoodsType>
+
+
+
+    <GoodsSubType>Окна</GoodsSubType>
+
+
+
+    <MaterialType>Пластик</MaterialType>
+
+
+
+    <ProfileBrand>KBE</ProfileBrand>
+
+
+
+    <BusinessSubType>Поворотно-откидное</BusinessSubType>
+
+
+
+    <AdType>Товар от производителя</AdType>
+
+
+
+    <OperationType>Продам</OperationType>
+
+
+
+    <Condition>Новое</Condition>
+
+
+
+    <Title>Окна без монтажа - с доставкой— Павловск</Title>
+
+
+
+    <Description>Нужны просто качественные окна — без навязанного монтажа?
+
+
+
+ 
+
+
+
+ МЫ РАБОТАЕМ ИМЕННО ДЛЯ ВАС!
+
+
+
+ 🚛 ДОСТАВКА в ПАВЛОВСК КАЖДЫЙ ПОНЕДЕЛЬНИК !
+
+
+
+ 
+
+
+
+ Отгружаем окна ПВХ напрямую с производства. Работаем в Воронеже с 2007 года. Продаём напрямую — без посредников и наценки магазина.
+
+
+
+ 
+
+
+
+ Если у вас есть своя бригада или вы устанавливаете сами — берите окна у нас. Экономия до 40% по сравнению с «под ключ».
+
+
+
+ 
+
+
+
+ Почему выбирают «Эталон Пласт»:
+
+
+
+ 
+
+
+
+ Напрямую с производства — без посредников и наценки.
+
+
+
+ Любые профили: VEKA, REHAU, KBE, Хагель, БРУСБОКС, Provedal.
+
+
+
+ Фурнитура: Maco, Vorne, Esse, Reze.
+
+
+
+ Доставка по Воронежу и области — бережно, без повреждений.
+
+
+
+ Счёт с НДС, договор, гарантийный талон.
+
+
+
+ 
+
+
+
+ *окно 1100x1300 поворотно-откидное (Хагель 58, белое, 2 стекла) — от 9 500 р.
+ *окно 450x500 глухое (Хагель 58, белое, 2 стекла) — от 1 500 р.
+
+
+
+ 
+
+
+
+ 
+
+
+
+ Наш офис и склад находятся в Воронеже, но это не повод переплачивать логистам!
+
+
+
+ 
+
+
+
+
+
+
+ 
+
+
+
+ ✅ Доставка в Павловск: привезём даже одно окно.
+
+
+
+ Привезём прямо на объект, бережно упакованными, без повреждений.
+
+
+
+ ✅Оформление заказа в офисе или дистанционно.
+
+
+
+ 
+
+
+
+ В ближайшие населённые пункты — условия доставки обсудим при заказе.
+
+
+
+ 
+
+
+
+ Вам не нужно никуда звонить и ждать менеджера.
+
+
+
+ 
+
+
+
+ Просто НАПИШИТЕ нам в чат Авито:
+
+
+
+ — Размеры (Ширина x Высота)
+
+
+
+ — Как должно открываться (глухое, поворотное, откидное)
+
+
+
+ — Нужны ли подоконники и отливы
+
+
+
+ 
+
+
+
+ Пример: окно 1200x1400 поворотно-откидное — ответим с ценой за 5 минут!
+
+
+
+ 
+
+
+
+ Добавьте объявление в Избранное, чтобы всегда был под рукой прямой выход на заводские цены без переплат.</Description>
+
+
+
+    <Price>1500</Price>
+
+
+
+    <Address>Воронежская обл., Павловск</Address>
+
+
+
+    <Images>
+
+
+
+      <Image url="http://avito.ru/autoload/1/items-to-feed/images?imageSlug=/image/1/1.rlawQ7awAr-G9ICy4BX-Io3jAL8A6gq1Bg.UCHrN--41WRpP6AS4RmxSZYR6dudxVAGVdeBha6kI6U" />
+
+
+
+      <Image url="http://avito.ru/autoload/1/items-to-feed/images?imageSlug=/image/1/1.a13Hkrawx7TxJUW5neMQIvwyxbR3O8--cQ.GlqSJ57fQIhal_ADMmRYDWDpqaW5swYFNt0dAHvgWWY" />
+
+
+
+      <Image url="http://avito.ru/autoload/1/items-to-feed/images?imageSlug=/image/1/1.n5ZXhrawM39hMbFyZZj83WomMX_nLzt14Q.26SToAMvNf9MJK53Ru-pzL0UmeEHLtx7Io516Qs7hHc" />
+
+
+
+      <Image url="http://avito.ru/autoload/1/items-to-feed/images?imageSlug=/image/1/1.uTU7RLawFdwN85fRRS6AQAbkF9yL7R3WjQ.Q_24Oj9QDkRnDA6g-vpgbA7dNDnA7VM9pbRdxub35s8" />
+
+
+
+      <Image url="http://avito.ru/autoload/1/items-to-feed/images?imageSlug=/image/1/1.LSPbVLawgcrt4wPHjTQCaOb0g8pr_YnAbQ.oQ9e177nuOS7_F0oPj8lOSRX6MqMZGnZuazyCF4Nun8" />
+
+
+
+      <Image url="http://avito.ru/autoload/1/items-to-feed/images?imageSlug=/image/1/1.HCncWLawsMDq7zLN6GR_YuH4ssBs8bjKag.eBJOGj5ZRGUyKgh4U2IsOjPZV3SAQWYepdTVyEuODKQ" />
+
+
+
+      <Image url="http://avito.ru/autoload/1/items-to-feed/images?imageSlug=/image/1/1.kfNoJ7awPRpekL8XRjW3h1WHPxrYjjUQ3g.87OdYbXcAa4Tqs3L9VTkufP3bhQca3VqtvlSHDgssMs" />
+
+
+
+    </Images>
+
+
+
+  
+
+
+
+    <Promo>Manual</Promo>
+
+
+
+    <PromoManualOptions>
+
+
+
+      <Item>
+
+
+
+        <Bid>5</Bid>
+
+
+
+        <DailyLimit>1500</DailyLimit>
+
+
+
+      </Item>
+
+
+
+    </PromoManualOptions>
+
+
+
+  </Ad>
+
+
+
   </Ads>
