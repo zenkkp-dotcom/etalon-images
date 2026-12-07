@@ -10014,6 +10014,57 @@ ______
     </PromoManualOptions>
   </Ad>
   <Ad>
+    <Id>EP_BM_SEMIL</Id>
+    <AllowEmail>Нет</AllowEmail>
+    <ManagerName>Эталон Пласт</ManagerName>
+    <ContactPhone>+7 (473) 261-25-95</ContactPhone>
+    <ContactMethod>По телефону и в сообщениях</ContactMethod>
+    <Category>Ремонт и строительство</Category>
+    <GoodsType>Окна и балконы</GoodsType>
+    <GoodsSubType>Окна</GoodsSubType>
+    <MaterialType>Пластик</MaterialType>
+    <ProfileBrand>Другой</ProfileBrand>
+    <BusinessSubType>Глухое</BusinessSubType>
+    <AdType>Товар от производителя</AdType>
+    <OperationType>Продам</OperationType>
+    <Condition>Новое</Condition>
+    <Availability>Под заказ</Availability>
+    <Title>Глухое окно 400×500 под заказ — без монтажа</Title>
+    <Description><![CDATA[Под заказ: глухое пластиковое окно 400×500 мм за 1 350 ₽, без монтажа.
+Профиль Hagel 58, белый. Стеклопакет в два стекла. Створки и ручки нет: стеклопакет стоит прямо в раме, окно не открывается.
+
+Подходит для сарая, хозблока или летнего душа на участке — проём небольшой, нужен только свет.
+
+1 350 ₽ — цена самого окна: рама со стеклопакетом. Подоконник, отлив — не входят. Это товар под заказ: изготовление до 7 дней с момента оплаты. Без монтажа и без замера: вы покупаете только окно.
+
+Без створки и фурнитуры окно проще и дешевле открывающегося.
+
+Конечная цена зависит от размера, числа створок, типа открывания, стеклопакета и цвета. Пришлите размеры в чат — посчитаем, можно фото схемы на бумаге.
+
+«Эталон Пласт» продаёт окна в Воронеже с 2007 года.
+
+Доставка в Семилуки: от какого количества окон повезёт завод, подтвердит менеджер в чате. Разгрузка — силами покупателя.
+
+Заказ оплачивается полностью, 100 %. Частным лицам — QR-код, организациям — счёт с НДС.
+
+Пишите в чат — посчитаем ваш размер.]]></Description>
+    <Price>1350</Price>
+    <Address>Воронежская обл., Семилуки</Address>
+    <Images>
+      <Image url="https://raw.githubusercontent.com/zenkkp-dotcom/etalon-images/main/carousel10/bm1207_semil/01.jpg"/>
+      <Image url="https://raw.githubusercontent.com/zenkkp-dotcom/etalon-images/main/carousel10/bm1207_semil/02.jpg"/>
+      <Image url="https://raw.githubusercontent.com/zenkkp-dotcom/etalon-images/main/carousel10/bm1207_semil/03.jpg"/>
+      <Image url="https://raw.githubusercontent.com/zenkkp-dotcom/etalon-images/main/carousel10/bm1207_semil/04.jpg"/>
+    </Images>
+    <Promo>Manual</Promo>
+    <PromoManualOptions>
+      <Item>
+        <Bid>5</Bid>
+        <DailyLimit>200</DailyLimit>
+      </Item>
+    </PromoManualOptions>
+  </Ad>
+  <Ad>
     <Id>EP_W1023_ROSS1</Id>
     <AllowEmail>Нет</AllowEmail>
     <ManagerName>Эталон Пласт</ManagerName>
@@ -10212,6 +10263,57 @@ ______
       <Image url="https://raw.githubusercontent.com/zenkkp-dotcom/etalon-images/main/carousel10/rp1207_ross/02.jpg"/>
       <Image url="https://raw.githubusercontent.com/zenkkp-dotcom/etalon-images/main/carousel10/rp1207_ross/03.jpg"/>
       <Image url="https://raw.githubusercontent.com/zenkkp-dotcom/etalon-images/main/carousel10/rp1207_ross/04.jpg"/>
+    </Images>
+    <Promo>Manual</Promo>
+    <PromoManualOptions>
+      <Item>
+        <Bid>5</Bid>
+        <DailyLimit>200</DailyLimit>
+      </Item>
+    </PromoManualOptions>
+  </Ad>
+  <Ad>
+    <Id>EP_BM_ROSS</Id>
+    <AllowEmail>Нет</AllowEmail>
+    <ManagerName>Эталон Пласт</ManagerName>
+    <ContactPhone>+7 (473) 261-25-95</ContactPhone>
+    <ContactMethod>По телефону и в сообщениях</ContactMethod>
+    <Category>Ремонт и строительство</Category>
+    <GoodsType>Окна и балконы</GoodsType>
+    <GoodsSubType>Окна</GoodsSubType>
+    <MaterialType>Пластик</MaterialType>
+    <ProfileBrand>Другой</ProfileBrand>
+    <BusinessSubType>Глухое</BusinessSubType>
+    <AdType>Товар от производителя</AdType>
+    <OperationType>Продам</OperationType>
+    <Condition>Новое</Condition>
+    <Availability>Под заказ</Availability>
+    <Title>Глухое окно ПВХ 450×400 под заказ, без монтажа</Title>
+    <Description><![CDATA[Глухое окно ПВХ 450×400 мм под заказ — 1 250 ₽ без монтажа.
+Что внутри: профиль Hagel 58 белого цвета и стеклопакет в два стекла. Окно глухое, то есть не открывается — створки и ручки в нём нет.
+
+Такое ставят в гараж, сарай или курятник — туда, где окно открывать незачем.
+
+1 250 ₽ — цена самого окна: рама со стеклопакетом. Подоконник, отлив — не входят. Изготавливаем под заказ, до 7 дней с момента оплаты. Без установки и замера — только само окно.
+
+Без створки и фурнитуры окно проще и дешевле открывающегося.
+
+«Эталон Пласт» — работаем в Воронеже с 2007 года.
+
+Конечная цена зависит от размера, числа створок, типа открывания, стеклопакета и цвета. Пришлите размеры в чат — посчитаем, можно фото схемы на бумаге.
+
+Доставка бесплатная, день и место доставки согласуем в чате. Разгрузка — силами покупателя.
+
+Предоплата 100 %: окно изготавливают под заказ. Частные лица платят по QR-коду, организации — по счёту с НДС.
+
+Пишите в чат — посчитаем ваш размер.]]></Description>
+    <Price>1250</Price>
+    <Address>Воронежская обл., Россошь</Address>
+    <Images>
+      <Image url="https://raw.githubusercontent.com/zenkkp-dotcom/etalon-images/main/carousel10/bm1207_ross/01.jpg"/>
+      <Image url="https://raw.githubusercontent.com/zenkkp-dotcom/etalon-images/main/carousel10/bm1207_ross/02.jpg"/>
+      <Image url="https://raw.githubusercontent.com/zenkkp-dotcom/etalon-images/main/carousel10/bm1207_ross/03.jpg"/>
+      <Image url="https://raw.githubusercontent.com/zenkkp-dotcom/etalon-images/main/carousel10/bm1207_ross/04.jpg"/>
     </Images>
     <Promo>Manual</Promo>
     <PromoManualOptions>
@@ -10440,6 +10542,57 @@ ______
     </PromoManualOptions>
   </Ad>
   <Ad>
+    <Id>EP_BM_BORIS</Id>
+    <AllowEmail>Нет</AllowEmail>
+    <ManagerName>Эталон Пласт</ManagerName>
+    <ContactPhone>+7 (473) 261-25-95</ContactPhone>
+    <ContactMethod>По телефону и в сообщениях</ContactMethod>
+    <Category>Ремонт и строительство</Category>
+    <GoodsType>Окна и балконы</GoodsType>
+    <GoodsSubType>Окна</GoodsSubType>
+    <MaterialType>Пластик</MaterialType>
+    <ProfileBrand>Другой</ProfileBrand>
+    <BusinessSubType>Глухое</BusinessSubType>
+    <AdType>Товар от производителя</AdType>
+    <OperationType>Продам</OperationType>
+    <Condition>Новое</Condition>
+    <Availability>Под заказ</Availability>
+    <Title>Окно ПВХ глухое 500×500 под заказ (без монтажа)</Title>
+    <Description><![CDATA[Окно ПВХ глухое 500×500 мм — 1 600 ₽, под заказ, без монтажа.
+Рама из белого профиля Hagel 58, внутри стеклопакет в два стекла. Это глухое окно: створки, петель и ручки нет.
+
+Для летней кухни, веранды или бани — квадратный проём, открывать не нужно.
+
+Цена 1 600 ₽ — за это окно целиком: рама и стеклопакет. Подоконник и отлив в неё не входят. Срок изготовления под заказ — до 7 дней с момента оплаты. Замерщик не выезжает, монтажники не приезжают: платите за окно.
+
+Конечная цена зависит от размера, числа створок, типа открывания, стеклопакета и цвета. Пришлите размеры в чат — посчитаем, можно фото схемы на бумаге.
+
+С 2007 года продаём окна в Воронеже — компания «Эталон Пласт».
+
+Глухое окно — самый простой вариант: в нём нет створки и фурнитуры, ломаться нечему.
+
+Оплата — 100 % при оформлении заказа: окно делают под вас. Частным лицам — по QR-коду, организациям — по счёту с НДС.
+
+Доставка бесплатная, день и место доставки согласуем в чате. Разгрузка — силами покупателя.
+
+Напишите в чат размер — ответим ценой.]]></Description>
+    <Price>1600</Price>
+    <Address>Воронежская обл., Борисоглебск</Address>
+    <Images>
+      <Image url="https://raw.githubusercontent.com/zenkkp-dotcom/etalon-images/main/carousel10/bm1207_boris/01.jpg"/>
+      <Image url="https://raw.githubusercontent.com/zenkkp-dotcom/etalon-images/main/carousel10/bm1207_boris/02.jpg"/>
+      <Image url="https://raw.githubusercontent.com/zenkkp-dotcom/etalon-images/main/carousel10/bm1207_boris/03.jpg"/>
+      <Image url="https://raw.githubusercontent.com/zenkkp-dotcom/etalon-images/main/carousel10/bm1207_boris/04.jpg"/>
+    </Images>
+    <Promo>Manual</Promo>
+    <PromoManualOptions>
+      <Item>
+        <Bid>5</Bid>
+        <DailyLimit>200</DailyLimit>
+      </Item>
+    </PromoManualOptions>
+  </Ad>
+  <Ad>
     <Id>EP_W1023_LISKI1</Id>
     <AllowEmail>Нет</AllowEmail>
     <ManagerName>Эталон Пласт</ManagerName>
@@ -10641,6 +10794,57 @@ ______
       <Image url="https://raw.githubusercontent.com/zenkkp-dotcom/etalon-images/main/carousel10/rp1207_liski/02.jpg"/>
       <Image url="https://raw.githubusercontent.com/zenkkp-dotcom/etalon-images/main/carousel10/rp1207_liski/03.jpg"/>
       <Image url="https://raw.githubusercontent.com/zenkkp-dotcom/etalon-images/main/carousel10/rp1207_liski/04.jpg"/>
+    </Images>
+    <Promo>Manual</Promo>
+    <PromoManualOptions>
+      <Item>
+        <Bid>5</Bid>
+        <DailyLimit>200</DailyLimit>
+      </Item>
+    </PromoManualOptions>
+  </Ad>
+  <Ad>
+    <Id>EP_BM_LISKI</Id>
+    <AllowEmail>Нет</AllowEmail>
+    <ManagerName>Эталон Пласт</ManagerName>
+    <ContactPhone>+7 (473) 261-25-95</ContactPhone>
+    <ContactMethod>По телефону и в сообщениях</ContactMethod>
+    <Category>Ремонт и строительство</Category>
+    <GoodsType>Окна и балконы</GoodsType>
+    <GoodsSubType>Окна</GoodsSubType>
+    <MaterialType>Пластик</MaterialType>
+    <ProfileBrand>Другой</ProfileBrand>
+    <BusinessSubType>Глухое</BusinessSubType>
+    <AdType>Товар от производителя</AdType>
+    <OperationType>Продам</OperationType>
+    <Condition>Новое</Condition>
+    <Availability>Под заказ</Availability>
+    <Title>Окно глухое 500×400 Hagel под заказ, без монтажа</Title>
+    <Description><![CDATA[1 350 ₽ — глухое окно ПВХ 500×400 мм под заказ, без монтажа.
+Профиль Hagel 58, белый. Стеклопакет в два стекла. Створки и ручки нет: стеклопакет стоит прямо в раме, окно не открывается.
+
+Для ванной или туалета в частном доме: проём небольшой, створка не нужна.
+
+В цену 1 350 ₽ входит окно целиком — рама и стеклопакет. Без подоконника и отлива. Окно делаем под заказ — до 7 дней с момента оплаты. Без монтажа и без замера: вы покупаете только окно.
+
+Нет створки — нет и фурнитуры, которую потом регулировать.
+
+Конечная цена зависит от размера, числа створок, типа открывания, стеклопакета и цвета. Пришлите размеры в чат — посчитаем, можно фото схемы на бумаге.
+
+Мы — «Эталон Пласт», в Воронеже с 2007 года.
+
+Доставка бесплатная, день и место доставки согласуем в чате. Разгрузка — силами покупателя.
+
+Оплата 100 % при заказе. Для частных лиц — QR-код, для организаций — счёт с НДС.
+
+Вопросы и размеры — в чат Авито.]]></Description>
+    <Price>1350</Price>
+    <Address>Воронежская обл., Лиски</Address>
+    <Images>
+      <Image url="https://raw.githubusercontent.com/zenkkp-dotcom/etalon-images/main/carousel10/bm1207_liski/01.jpg"/>
+      <Image url="https://raw.githubusercontent.com/zenkkp-dotcom/etalon-images/main/carousel10/bm1207_liski/02.jpg"/>
+      <Image url="https://raw.githubusercontent.com/zenkkp-dotcom/etalon-images/main/carousel10/bm1207_liski/03.jpg"/>
+      <Image url="https://raw.githubusercontent.com/zenkkp-dotcom/etalon-images/main/carousel10/bm1207_liski/04.jpg"/>
     </Images>
     <Promo>Manual</Promo>
     <PromoManualOptions>
@@ -12273,6 +12477,57 @@ CPОЧHO ПИШИTE HАМ В ЧАТ!!!
       </Item>
     </PromoManualOptions>
   </Ad>
+  <Ad>
+    <Id>EP_BM_VRN1</Id>
+    <AllowEmail>Нет</AllowEmail>
+    <ManagerName>Эталон Пласт</ManagerName>
+    <ContactPhone>+7 (473) 261-25-95</ContactPhone>
+    <ContactMethod>По телефону и в сообщениях</ContactMethod>
+    <Category>Ремонт и строительство</Category>
+    <GoodsType>Окна и балконы</GoodsType>
+    <GoodsSubType>Окна</GoodsSubType>
+    <MaterialType>Пластик</MaterialType>
+    <ProfileBrand>Другой</ProfileBrand>
+    <BusinessSubType>Глухое</BusinessSubType>
+    <AdType>Товар от производителя</AdType>
+    <OperationType>Продам</OperationType>
+    <Condition>Новое</Condition>
+    <Availability>Под заказ</Availability>
+    <Title>Окно ПВХ глухое 400×400 под заказ (без монтажа)</Title>
+    <Description><![CDATA[Окно ПВХ глухое 400×400 мм — 1 200 ₽, под заказ, без монтажа.
+Белый профиль Hagel 58, стеклопакет из двух стёкол. Окно не открывается — ни створки, ни ручки, стекло закреплено в раме.
+
+Маленькое окно для санузла, кладовой или лестницы в частном доме — там, где нужен свет, а проветривать через это окно не нужно.
+
+В цену 1 200 ₽ входит окно целиком — рама и стеклопакет. Без подоконника и отлива. Срок изготовления под заказ — до 7 дней с момента оплаты. Монтажа и замера в цене нет — только изделие.
+
+Конечная цена зависит от размера, числа створок, типа открывания, стеклопакета и цвета. Пришлите размеры в чат — посчитаем, можно фото схемы на бумаге.
+
+Нет створки — нет и фурнитуры, которую потом регулировать.
+
+Самовывоз со склада на Пеше-Стрелецкой, 54Б (это склад, не офис) или из офиса на Ленинском проспекте, 20/1. Доставку по адресу обсудим в чате.
+
+С 2007 года продаём окна в Воронеже — компания «Эталон Пласт».
+
+Оплата — 100 % при оформлении заказа: окно делают под вас. Частным лицам — по QR-коду, организациям — по счёту с НДС.
+
+Вопросы и размеры — в чат Авито.]]></Description>
+    <Price>1200</Price>
+    <Address>Воронеж, Ленинский проспект, 20/1</Address>
+    <Images>
+      <Image url="https://raw.githubusercontent.com/zenkkp-dotcom/etalon-images/main/carousel10/bm1207_vrn1/01.jpg"/>
+      <Image url="https://raw.githubusercontent.com/zenkkp-dotcom/etalon-images/main/carousel10/bm1207_vrn1/02.jpg"/>
+      <Image url="https://raw.githubusercontent.com/zenkkp-dotcom/etalon-images/main/carousel10/bm1207_vrn1/03.jpg"/>
+      <Image url="https://raw.githubusercontent.com/zenkkp-dotcom/etalon-images/main/carousel10/bm1207_vrn1/04.jpg"/>
+    </Images>
+    <Promo>Manual</Promo>
+    <PromoManualOptions>
+      <Item>
+        <Bid>5</Bid>
+        <DailyLimit>200</DailyLimit>
+      </Item>
+    </PromoManualOptions>
+  </Ad>
 
   <Ad>
     <Id>EP_VRN_MONTAZH</Id>
@@ -12533,6 +12788,57 @@ CPОЧHO ПИШИTE HАМ В ЧАТ!!!
       <Image url="https://raw.githubusercontent.com/zenkkp-dotcom/etalon-images/main/carousel10/rp1207_vrnkit/02.jpg"/>
       <Image url="https://raw.githubusercontent.com/zenkkp-dotcom/etalon-images/main/carousel10/rp1207_vrnkit/03.jpg"/>
       <Image url="https://raw.githubusercontent.com/zenkkp-dotcom/etalon-images/main/carousel10/rp1207_vrnkit/04.jpg"/>
+    </Images>
+    <Promo>Manual</Promo>
+    <PromoManualOptions>
+      <Item>
+        <Bid>5</Bid>
+        <DailyLimit>200</DailyLimit>
+      </Item>
+    </PromoManualOptions>
+  </Ad>
+  <Ad>
+    <Id>EP_BM_VRN2</Id>
+    <AllowEmail>Нет</AllowEmail>
+    <ManagerName>Эталон Пласт</ManagerName>
+    <ContactPhone>+7 (473) 261-25-95</ContactPhone>
+    <ContactMethod>По телефону и в сообщениях</ContactMethod>
+    <Category>Ремонт и строительство</Category>
+    <GoodsType>Окна и балконы</GoodsType>
+    <GoodsSubType>Окна</GoodsSubType>
+    <MaterialType>Пластик</MaterialType>
+    <ProfileBrand>Другой</ProfileBrand>
+    <BusinessSubType>Глухое</BusinessSubType>
+    <AdType>Товар от производителя</AdType>
+    <OperationType>Продам</OperationType>
+    <Condition>Новое</Condition>
+    <Availability>Под заказ</Availability>
+    <Title>Глухое окно ПВХ 600×400 под заказ, без монтажа</Title>
+    <Description><![CDATA[Глухое окно ПВХ 600×400 мм под заказ — 1 550 ₽ без монтажа.
+Рама из белого профиля Hagel 58, внутри стеклопакет в два стекла. Это глухое окно: створки, петель и ручки нет.
+
+Вытянутое окно под потолок — в гараж, мастерскую или подсобку: света хватает, а открывать его не придётся.
+
+Цена указана за окно целиком: рама и стеклопакет. Подоконник и отлив — не в цене. Изготавливаем под заказ, до 7 дней с момента оплаты. Замерщик не выезжает, монтажники не приезжают: платите за окно.
+
+Конечная цена зависит от размера, числа створок, типа открывания, стеклопакета и цвета. Пришлите размеры в чат — посчитаем, можно фото схемы на бумаге.
+
+«Эталон Пласт» — работаем в Воронеже с 2007 года.
+
+Глухое окно проще открывающегося: ни петель, ни ручки, только рама и стекло.
+
+Предоплата 100 %: окно изготавливают под заказ. Частные лица платят по QR-коду, организации — по счёту с НДС.
+
+Забрать можно из офиса на Ленинском проспекте, 20/1 или со склада на Пеше-Стрелецкой, 54Б (склад, не офис). Доставку по адресу обсудим в чате.
+
+Чтобы посчитать свой размер, напишите в чат.]]></Description>
+    <Price>1550</Price>
+    <Address>Воронеж, Пеше-Стрелецкая улица</Address>
+    <Images>
+      <Image url="https://raw.githubusercontent.com/zenkkp-dotcom/etalon-images/main/carousel10/bm1207_vrn2/01.jpg"/>
+      <Image url="https://raw.githubusercontent.com/zenkkp-dotcom/etalon-images/main/carousel10/bm1207_vrn2/02.jpg"/>
+      <Image url="https://raw.githubusercontent.com/zenkkp-dotcom/etalon-images/main/carousel10/bm1207_vrn2/03.jpg"/>
+      <Image url="https://raw.githubusercontent.com/zenkkp-dotcom/etalon-images/main/carousel10/bm1207_vrn2/04.jpg"/>
     </Images>
     <Promo>Manual</Promo>
     <PromoManualOptions>
@@ -12918,6 +13224,57 @@ CPОЧHO ПИШИTE HАМ В ЧАТ!!!
       </Item>
     </PromoManualOptions>
   </Ad>
+  <Ad>
+    <Id>EP_BM_USMAN</Id>
+    <AllowEmail>Нет</AllowEmail>
+    <ManagerName>Эталон Пласт</ManagerName>
+    <ContactPhone>+7 (473) 261-25-95</ContactPhone>
+    <ContactMethod>По телефону и в сообщениях</ContactMethod>
+    <Category>Ремонт и строительство</Category>
+    <GoodsType>Окна и балконы</GoodsType>
+    <GoodsSubType>Окна</GoodsSubType>
+    <MaterialType>Пластик</MaterialType>
+    <ProfileBrand>Другой</ProfileBrand>
+    <BusinessSubType>Глухое</BusinessSubType>
+    <AdType>Товар от производителя</AdType>
+    <OperationType>Продам</OperationType>
+    <Condition>Новое</Condition>
+    <Availability>Под заказ</Availability>
+    <Title>Окно глухое 450×450 Hagel под заказ, без монтажа</Title>
+    <Description><![CDATA[1 350 ₽ — глухое окно ПВХ 450×450 мм под заказ, без монтажа.
+Что внутри: профиль Hagel 58 белого цвета и стеклопакет в два стекла. Окно глухое, то есть не открывается — створки и ручки в нём нет.
+
+Квадратное окошко в баню или пристройку к ней: створка там не нужна, а свет будет.
+
+Цена 1 350 ₽ — за это окно целиком: рама и стеклопакет. Подоконник и отлив в неё не входят. Окно делаем под заказ — до 7 дней с момента оплаты. Без установки и замера — только само окно.
+
+Глухое окно — самый простой вариант: в нём нет створки и фурнитуры, ломаться нечему.
+
+Мы — «Эталон Пласт», в Воронеже с 2007 года.
+
+Конечная цена зависит от размера, числа створок, типа открывания, стеклопакета и цвета. Пришлите размеры в чат — посчитаем, можно фото схемы на бумаге.
+
+Доставка в Новую Усмань: от какого количества окон повезёт завод (обычно от 4–5 изделий), подтвердит менеджер в чате. Разгрузка — силами покупателя.
+
+Оплата 100 % при заказе. Для частных лиц — QR-код, для организаций — счёт с НДС.
+
+Напишите в чат размер — ответим ценой.]]></Description>
+    <Price>1350</Price>
+    <Address>Воронежская обл., Новая Усмань</Address>
+    <Images>
+      <Image url="https://raw.githubusercontent.com/zenkkp-dotcom/etalon-images/main/carousel10/bm1207_usman/01.jpg"/>
+      <Image url="https://raw.githubusercontent.com/zenkkp-dotcom/etalon-images/main/carousel10/bm1207_usman/02.jpg"/>
+      <Image url="https://raw.githubusercontent.com/zenkkp-dotcom/etalon-images/main/carousel10/bm1207_usman/03.jpg"/>
+      <Image url="https://raw.githubusercontent.com/zenkkp-dotcom/etalon-images/main/carousel10/bm1207_usman/04.jpg"/>
+    </Images>
+    <Promo>Manual</Promo>
+    <PromoManualOptions>
+      <Item>
+        <Bid>5</Bid>
+        <DailyLimit>200</DailyLimit>
+      </Item>
+    </PromoManualOptions>
+  </Ad>
 
   <Ad>
     <Id>EP_W1023_PAVL1</Id>
@@ -13049,6 +13406,57 @@ CPОЧHO ПИШИTE HАМ В ЧАТ!!!
       <Image url="https://raw.githubusercontent.com/zenkkp-dotcom/etalon-images/main/carousel10/rp1207_pavl/02.jpg"/>
       <Image url="https://raw.githubusercontent.com/zenkkp-dotcom/etalon-images/main/carousel10/rp1207_pavl/03.jpg"/>
       <Image url="https://raw.githubusercontent.com/zenkkp-dotcom/etalon-images/main/carousel10/rp1207_pavl/04.jpg"/>
+    </Images>
+    <Promo>Manual</Promo>
+    <PromoManualOptions>
+      <Item>
+        <Bid>5</Bid>
+        <DailyLimit>200</DailyLimit>
+      </Item>
+    </PromoManualOptions>
+  </Ad>
+  <Ad>
+    <Id>EP_BM_PAVL</Id>
+    <AllowEmail>Нет</AllowEmail>
+    <ManagerName>Эталон Пласт</ManagerName>
+    <ContactPhone>+7 (473) 261-25-95</ContactPhone>
+    <ContactMethod>По телефону и в сообщениях</ContactMethod>
+    <Category>Ремонт и строительство</Category>
+    <GoodsType>Окна и балконы</GoodsType>
+    <GoodsSubType>Окна</GoodsSubType>
+    <MaterialType>Пластик</MaterialType>
+    <ProfileBrand>Другой</ProfileBrand>
+    <BusinessSubType>Глухое</BusinessSubType>
+    <AdType>Товар от производителя</AdType>
+    <OperationType>Продам</OperationType>
+    <Condition>Новое</Condition>
+    <Availability>Под заказ</Availability>
+    <Title>Глухое окно 550×450 под заказ — без монтажа</Title>
+    <Description><![CDATA[Под заказ: глухое пластиковое окно 550×450 мм за 1 600 ₽, без монтажа.
+Белый профиль Hagel 58, стеклопакет из двух стёкол. Окно не открывается — ни створки, ни ручки, стекло закреплено в раме.
+
+В кладовую, котельную или на лестничный пролёт — где нужен дневной свет, а не проветривание.
+
+Цена указана за окно целиком: рама и стеклопакет. Подоконник и отлив — не в цене. Это товар под заказ: изготовление до 7 дней с момента оплаты. Монтажа и замера в цене нет — только изделие.
+
+Конечная цена зависит от размера, числа створок, типа открывания, стеклопакета и цвета. Пришлите размеры в чат — посчитаем, можно фото схемы на бумаге.
+
+Глухое окно проще открывающегося: ни петель, ни ручки, только рама и стекло.
+
+Доставка бесплатная, день и место доставки согласуем в чате. Разгрузка — силами покупателя.
+
+«Эталон Пласт» продаёт окна в Воронеже с 2007 года.
+
+Заказ оплачивается полностью, 100 %. Частным лицам — QR-код, организациям — счёт с НДС.
+
+Чтобы посчитать свой размер, напишите в чат.]]></Description>
+    <Price>1600</Price>
+    <Address>Воронежская обл., Павловск</Address>
+    <Images>
+      <Image url="https://raw.githubusercontent.com/zenkkp-dotcom/etalon-images/main/carousel10/bm1207_pavl/01.jpg"/>
+      <Image url="https://raw.githubusercontent.com/zenkkp-dotcom/etalon-images/main/carousel10/bm1207_pavl/02.jpg"/>
+      <Image url="https://raw.githubusercontent.com/zenkkp-dotcom/etalon-images/main/carousel10/bm1207_pavl/03.jpg"/>
+      <Image url="https://raw.githubusercontent.com/zenkkp-dotcom/etalon-images/main/carousel10/bm1207_pavl/04.jpg"/>
     </Images>
     <Promo>Manual</Promo>
     <PromoManualOptions>
