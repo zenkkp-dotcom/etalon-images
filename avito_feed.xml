@@ -14994,6 +14994,301 @@ CPОЧHO ПИШИTE HАМ В ЧАТ!!!
       </Item>
     </PromoManualOptions>
   </Ad>
+  <Ad>
+    <Id>EP_VRN_MONTAZH2</Id>
+    <AllowEmail>Нет</AllowEmail>
+    <ManagerName>Эталон Пласт</ManagerName>
+    <ContactPhone>+7 (473) 261-25-95</ContactPhone>
+    <ContactMethod>По телефону и в сообщениях</ContactMethod>
+    <Category>Ремонт и строительство</Category>
+    <GoodsType>Окна и балконы</GoodsType>
+    <GoodsSubType>Окна</GoodsSubType>
+    <MaterialType>Пластик</MaterialType>
+    <ProfileBrand>Другой</ProfileBrand>
+    <BusinessSubType>Поворотно-откидное</BusinessSubType>
+    <AdType>Товар от производителя</AdType>
+    <OperationType>Продам</OperationType>
+    <Condition>Новое</Condition>
+    <Availability>Под заказ</Availability>
+    <Title>Окна ПВХ для монтажников на объекты, без монтажа</Title>
+    <Description><![CDATA[Ставите окна клиентам сами? Берите у нас только окна, без замера и монтажа в цене. Сколько брать с клиента за установку, решаете вы.
+
+Окна делаем под заказ по вашим размерам. Профиль Hagel 58, белый, стеклопакет в два стекла. Нужен другой профиль, три стекла или ламинация — посчитаем.
+
+Цена 1 100 ₽ в объявлении — за глухое окно 400×350 (Hagel 58, белое, 2 стекла).
+Чем больше окно и чем больше в нём створок, тем выше цена. Сравните по нашему калькулятору, без монтажа:
+— глухое 900×900 — 3 400 ₽
+— поворотно-откидное, одна створка, 600×1000 — 6 050 ₽
+— две створки 1200×1200, открывается одна — 9 700 ₽
+— двустворчатое 1300×1400, одна створка открывается — 11 050 ₽ (есть отдельным объявлением в нашем профиле)
+— три створки 2100×1500, открывается одна — 16 150 ₽
+— глухое 1000×1400 — 5 000 ₽
+Скидываете список проёмов в чат, мы считаем каждую позицию и итог.
+
+Изготовление — до 7 дней с момента оплаты заказа. Оплата 100 % при оформлении: окно делают под ваш проём, другому покупателю оно не подойдёт. Расчёт и договор присылаем до оплаты. Частным мастерам — оплата по QR-коду, организациям — счёт с НДС.
+
+Самовывоз со склада на Пеше-Стрелецкой, 54Б (это склад, не офис). Окна до 1000×1000 можно забрать в офисе на Ленинском проспекте, 20/1, по будням с 9:30 до 18:00.
+Доставка бесплатная по Воронежу и области. Куда и от какого количества повезут, скажем при расчёте. Погрузка и разгрузка — силами покупателя.
+
+«Эталон Пласт» продаёт окна в Воронеже с 2007 года. Работаем с частными бригадами, прорабами и организациями.
+
+Напишите в чат:
+1. Ширину и высоту каждого окна.
+2. Как оно открывается.
+3. Сколько штук и нужны ли подоконники с отливами.
+Отвечаем в чате, звонить не обязательно.
+
+Сохраните объявление в Избранное, чтобы окна на следующий объект считать здесь же.]]></Description>
+    <Price>1100</Price>
+    <Address>Воронеж, Московский проспект</Address>
+    <Images>
+      <Image url="https://raw.githubusercontent.com/zenkkp-dotcom/etalon-images/main/carousel10/hk1209_montazh/01.jpg"/>
+      <Image url="https://raw.githubusercontent.com/zenkkp-dotcom/etalon-images/main/carousel10/hk1209_montazh/02.jpg"/>
+      <Image url="https://raw.githubusercontent.com/zenkkp-dotcom/etalon-images/main/carousel10/hk1209_montazh/03.jpg"/>
+      <Image url="https://raw.githubusercontent.com/zenkkp-dotcom/etalon-images/main/carousel10/hk1209_montazh/04.jpg"/>
+    </Images>
+    <Promo>Manual</Promo>
+    <PromoManualOptions>
+      <Item>
+        <Bid>6</Bid>
+        <DailyLimit>300</DailyLimit>
+      </Item>
+    </PromoManualOptions>
+  </Ad>
+  <Ad>
+    <Id>EP_VRN_PRORAB2</Id>
+    <AllowEmail>Нет</AllowEmail>
+    <ManagerName>Эталон Пласт</ManagerName>
+    <ContactPhone>+7 (473) 261-25-95</ContactPhone>
+    <ContactMethod>По телефону и в сообщениях</ContactMethod>
+    <Category>Ремонт и строительство</Category>
+    <GoodsType>Окна и балконы</GoodsType>
+    <GoodsSubType>Окна</GoodsSubType>
+    <MaterialType>Пластик</MaterialType>
+    <ProfileBrand>Другой</ProfileBrand>
+    <BusinessSubType>Поворотно-откидное</BusinessSubType>
+    <AdType>Товар от производителя</AdType>
+    <OperationType>Продам</OperationType>
+    <Condition>Новое</Condition>
+    <Availability>Под заказ</Availability>
+    <Title>Окна ПВХ на объект для прорабов, без монтажа</Title>
+    <Description><![CDATA[Ведёте объект и закупаете окна под свою бригаду? Пришлите весь список проёмов одним сообщением: посчитаем каждое окно и итог по объекту. Монтаж в цену не входит, замерщика не навязываем.
+
+Цена 1 450 ₽ в объявлении — за глухое окно 550×400 (Hagel 58, белое, 2 стекла).
+На большие окна и окна со створками цена другая. Вот что выходит без монтажа:
+— глухое 1200×1200 — 5 100 ₽
+— двустворчатое 1300×1400, одна створка открывается — 11 050 ₽ (есть отдельным объявлением в нашем профиле)
+— поворотно-откидное, одна створка, 800×1400 — 8 350 ₽
+— три створки 1700×1400, открывается одна — 13 600 ₽
+— глухое 800×1000 — 3 350 ₽
+— две створки 1400×1500, открывается одна — 12 300 ₽
+Остальные размеры считаем по вашему списку.
+
+Все окна под заказ. Профиль Hagel 58, белый, стеклопакет в два стекла. По запросу посчитаем другой профиль, три стекла, ламинацию, подоконники и отливы.
+
+Изготовление до 7 дней с момента оплаты заказа. Платите 100 % при оформлении, расчёт и договор видите до оплаты. Организациям выставляем счёт с НДС, частным лицам даём QR-код.
+
+Окна забираете со склада на Пеше-Стрелецкой, 54Б (это склад, не офис). Небольшие, до 1000×1000, можно забрать и в офисе на Ленинском проспекте, 20/1 (будни, 9:30–18:00).
+Доставка бесплатная по Воронежу и области; от какого количества повезут на объект, подтвердим при расчёте. Погрузка и разгрузка — силами покупателя.
+
+«Эталон Пласт» работает в Воронеже с 2007 года, с частными мастерами и с организациями.
+
+Что прислать в чат: размеры каждого окна (ширина и высота), открывание, количество и нужны ли подоконники с отливами. Подойдёт фото схемы с объекта.
+
+Добавьте объявление в Избранное, чтобы следующий объект считать здесь же.]]></Description>
+    <Price>1450</Price>
+    <Address>Воронеж, улица Кирова</Address>
+    <Images>
+      <Image url="https://raw.githubusercontent.com/zenkkp-dotcom/etalon-images/main/carousel10/hk1209_prorab/01.jpg"/>
+      <Image url="https://raw.githubusercontent.com/zenkkp-dotcom/etalon-images/main/carousel10/hk1209_prorab/02.jpg"/>
+      <Image url="https://raw.githubusercontent.com/zenkkp-dotcom/etalon-images/main/carousel10/hk1209_prorab/03.jpg"/>
+      <Image url="https://raw.githubusercontent.com/zenkkp-dotcom/etalon-images/main/carousel10/hk1209_prorab/04.jpg"/>
+    </Images>
+    <Promo>Manual</Promo>
+    <PromoManualOptions>
+      <Item>
+        <Bid>6</Bid>
+        <DailyLimit>300</DailyLimit>
+      </Item>
+    </PromoManualOptions>
+  </Ad>
+  <Ad>
+    <Id>EP_VRN_DOM2</Id>
+    <AllowEmail>Нет</AllowEmail>
+    <ManagerName>Эталон Пласт</ManagerName>
+    <ContactPhone>+7 (473) 261-25-95</ContactPhone>
+    <ContactMethod>По телефону и в сообщениях</ContactMethod>
+    <Category>Ремонт и строительство</Category>
+    <GoodsType>Окна и балконы</GoodsType>
+    <GoodsSubType>Окна</GoodsSubType>
+    <MaterialType>Пластик</MaterialType>
+    <ProfileBrand>Другой</ProfileBrand>
+    <BusinessSubType>Поворотно-откидное</BusinessSubType>
+    <AdType>Товар от производителя</AdType>
+    <OperationType>Продам</OperationType>
+    <Condition>Новое</Condition>
+    <Availability>Под заказ</Availability>
+    <Title>Окна ПВХ в частный дом под заказ, без монтажа</Title>
+    <Description><![CDATA[Строите дом или меняете в нём окна своими руками? Сделаем окна по размерам ваших проёмов, а ставить будете сами или с вашим мастером. За замер и монтаж у нас не платите.
+
+В жилые комнаты обычно берут окна в две створки: одна открывается, вторая глухая. В котельную, санузел, кладовку или на лестницу хватит маленького глухого окна.
+
+Цена 1 650 ₽ в объявлении — за глухое окно 450×600 (Hagel 58, белое, 2 стекла).
+Ещё несколько окон для дома, цены без монтажа:
+— поворотно-откидное, одна створка, 700×1200 — 7 050 ₽
+— глухое 700×700 — 2 500 ₽
+— двустворчатое 1300×1400, одна створка открывается — 11 050 ₽ (есть отдельным объявлением в нашем профиле)
+— две створки 1400×1500, открывается одна — 12 300 ₽
+— три створки 2100×1500, открывается одна — 16 150 ₽
+Пришлите размеры всех окон дома, посчитаем комплект.
+
+Профиль Hagel 58, белый, стеклопакет в два стекла. Можно посчитать стеклопакет в три стекла, другой профиль или ламинацию под дерево.
+
+Изготовление — до 7 дней с момента оплаты заказа. Оплата 100 % при оформлении: частным лицам по QR-коду, организациям по счёту с НДС. До оплаты пришлём расчёт и договор.
+
+Доставка бесплатная по Воронежу и области. От какого количества окон повезут к вам, уточним при расчёте.
+Забрать самому можно со склада на Пеше-Стрелецкой, 54Б (это склад, не офис). Окна до 1000×1000 выдаём и в офисе на Ленинском проспекте, 20/1, в будни с 9:30 до 18:00. Погрузка и разгрузка — силами покупателя.
+
+«Эталон Пласт» продаёт окна в Воронеже с 2007 года.
+
+Пишите в чат ширину, высоту и открывание каждого окна. Схему, нарисованную от руки, тоже поймём.
+
+Сохраните объявление в Избранное, чтобы вернуться к нему, когда дойдёт до окон.]]></Description>
+    <Price>1650</Price>
+    <Address>Воронеж, Плехановская улица</Address>
+    <Images>
+      <Image url="https://raw.githubusercontent.com/zenkkp-dotcom/etalon-images/main/carousel10/hk1209_dom/01.jpg"/>
+      <Image url="https://raw.githubusercontent.com/zenkkp-dotcom/etalon-images/main/carousel10/hk1209_dom/02.jpg"/>
+      <Image url="https://raw.githubusercontent.com/zenkkp-dotcom/etalon-images/main/carousel10/hk1209_dom/03.jpg"/>
+      <Image url="https://raw.githubusercontent.com/zenkkp-dotcom/etalon-images/main/carousel10/hk1209_dom/04.jpg"/>
+    </Images>
+    <Promo>Manual</Promo>
+    <PromoManualOptions>
+      <Item>
+        <Bid>6</Bid>
+        <DailyLimit>300</DailyLimit>
+      </Item>
+    </PromoManualOptions>
+  </Ad>
+  <Ad>
+    <Id>EP_VRN_REMONT2</Id>
+    <AllowEmail>Нет</AllowEmail>
+    <ManagerName>Эталон Пласт</ManagerName>
+    <ContactPhone>+7 (473) 261-25-95</ContactPhone>
+    <ContactMethod>По телефону и в сообщениях</ContactMethod>
+    <Category>Ремонт и строительство</Category>
+    <GoodsType>Окна и балконы</GoodsType>
+    <GoodsSubType>Окна</GoodsSubType>
+    <MaterialType>Пластик</MaterialType>
+    <ProfileBrand>Другой</ProfileBrand>
+    <BusinessSubType>Поворотно-откидное</BusinessSubType>
+    <AdType>Товар от производителя</AdType>
+    <OperationType>Продам</OperationType>
+    <Condition>Новое</Condition>
+    <Availability>Под заказ</Availability>
+    <Title>Окна ПВХ на замену при ремонте, без монтажа</Title>
+    <Description><![CDATA[Затеяли ремонт и старые окна меняете сами? Сделаем новые по размерам ваших проёмов. Платите только за окна: замера и монтажа в цене нет.
+
+Цена 1 150 ₽ в объявлении — за глухое окно 350×450 (Hagel 58, белое, 2 стекла). Такое ставят в санузел или кладовку.
+Окна побольше и с открыванием стоят так, без монтажа:
+— поворотно-откидное, одна створка, 600×800 — 5 050 ₽
+— глухое 800×1000 — 3 350 ₽
+— поворотно-откидное, одна створка, 700×1200 — 7 050 ₽
+— две створки 1200×1200, открывается одна — 9 700 ₽
+— двустворчатое 1300×1400, одна створка открывается — 11 050 ₽ (есть отдельным объявлением в нашем профиле)
+Цену вашего окна назовём в чате.
+
+При ремонте чаще всего меняют окно в одну створку или в две. Профиль Hagel 58, белый, стеклопакет в два стекла. Подоконник и отлив посчитаем отдельно, если нужны.
+
+Делаем до 7 дней с момента оплаты заказа. Оплата 100 % при оформлении, потому что окно изготавливают под ваш проём. Расчёт и договор пришлём до оплаты, оплатить можно по QR-коду.
+
+Забрать окно можно со склада на Пеше-Стрелецкой, 54Б (это склад, не офис). Если оно не больше 1000×1000, то и в офисе на Ленинском проспекте, 20/1 (будни, 9:30–18:00).
+Доставка бесплатная по Воронежу и области; от какого количества повезут, скажем при расчёте. Погрузка и разгрузка — силами покупателя.
+
+«Эталон Пласт» в Воронеже с 2007 года.
+
+В чат пришлите:
+1. Ширину и высоту окна в миллиметрах.
+2. Как окно должно открываться.
+3. Сколько окон нужно.
+Можно сфотографировать схему на листке.
+
+Добавьте объявление в Избранное, пригодится, когда дойдёт до окон.]]></Description>
+    <Price>1150</Price>
+    <Address>Воронеж, Ленинский район</Address>
+    <Images>
+      <Image url="https://raw.githubusercontent.com/zenkkp-dotcom/etalon-images/main/carousel10/hk1209_remont/01.jpg"/>
+      <Image url="https://raw.githubusercontent.com/zenkkp-dotcom/etalon-images/main/carousel10/hk1209_remont/02.jpg"/>
+      <Image url="https://raw.githubusercontent.com/zenkkp-dotcom/etalon-images/main/carousel10/hk1209_remont/03.jpg"/>
+      <Image url="https://raw.githubusercontent.com/zenkkp-dotcom/etalon-images/main/carousel10/hk1209_remont/04.jpg"/>
+    </Images>
+    <Promo>Manual</Promo>
+    <PromoManualOptions>
+      <Item>
+        <Bid>6</Bid>
+        <DailyLimit>300</DailyLimit>
+      </Item>
+    </PromoManualOptions>
+  </Ad>
+  <Ad>
+    <Id>EP_VRN_VERANDA2</Id>
+    <AllowEmail>Нет</AllowEmail>
+    <ManagerName>Эталон Пласт</ManagerName>
+    <ContactPhone>+7 (473) 261-25-95</ContactPhone>
+    <ContactMethod>По телефону и в сообщениях</ContactMethod>
+    <Category>Ремонт и строительство</Category>
+    <GoodsType>Окна и балконы</GoodsType>
+    <GoodsSubType>Окна</GoodsSubType>
+    <MaterialType>Пластик</MaterialType>
+    <ProfileBrand>Другой</ProfileBrand>
+    <BusinessSubType>Поворотно-откидное</BusinessSubType>
+    <AdType>Товар от производителя</AdType>
+    <OperationType>Продам</OperationType>
+    <Condition>Новое</Condition>
+    <Availability>Под заказ</Availability>
+    <Title>Окна ПВХ для веранды и террасы, без монтажа</Title>
+    <Description><![CDATA[Остекляете веранду или террасу и ставить окна будете сами? Сделаем их по вашим размерам, замер и монтаж в цену не входят.
+
+На веранду часто берут высокие окна. Часть делают глухими, они дешевле, а пару створок — поворотно-откидными, чтобы летом проветривать.
+
+Цена 1 900 ₽ в объявлении — за глухое окно 650×500 (Hagel 58, белое, 2 стекла).
+Для веранды пригодятся и такие, цены без монтажа:
+— двустворчатое 1300×1400, одна створка открывается — 11 050 ₽ (есть отдельным объявлением в нашем профиле)
+— глухое 1000×1400 — 5 000 ₽
+— две створки 1200×1200, открывается одна — 9 700 ₽
+— поворотно-откидное, одна створка, 600×1000 — 6 050 ₽
+— три створки 1700×1400, открывается одна — 13 600 ₽
+— глухое 700×700 — 2 500 ₽
+Пришлите размеры всех проёмов, посчитаем веранду целиком.
+
+Профиль Hagel 58, белый, стеклопакет в два стекла. Под дерево, в три стекла или в другом профиле тоже посчитаем.
+
+Срок — до 7 дней с момента оплаты заказа. Заказ оплачивается полностью при оформлении (100 %), расчёт и договор вы получаете заранее. Частным лицам — QR-код, организациям — счёт с НДС.
+
+Доставка бесплатная по Воронежу и области; от какого количества повезут, подтвердим при расчёте. Самовывоз — со склада на Пеше-Стрелецкой, 54Б (это склад, не офис). Окна до 1000×1000 можно забрать в офисе на Ленинском проспекте, 20/1, по будням с 9:30 до 18:00.
+Погрузка и разгрузка — силами покупателя.
+
+«Эталон Пласт» работает в Воронеже с 2007 года.
+
+Напишите в чат ширину и высоту каждого окна и какие из них должны открываться. Фото схемы от руки тоже подойдёт.
+
+Добавьте объявление в Избранное, чтобы не потерять.]]></Description>
+    <Price>1900</Price>
+    <Address>Воронеж, Левобережный район</Address>
+    <Images>
+      <Image url="https://raw.githubusercontent.com/zenkkp-dotcom/etalon-images/main/carousel10/hk1209_veranda/01.jpg"/>
+      <Image url="https://raw.githubusercontent.com/zenkkp-dotcom/etalon-images/main/carousel10/hk1209_veranda/02.jpg"/>
+      <Image url="https://raw.githubusercontent.com/zenkkp-dotcom/etalon-images/main/carousel10/hk1209_veranda/03.jpg"/>
+      <Image url="https://raw.githubusercontent.com/zenkkp-dotcom/etalon-images/main/carousel10/hk1209_veranda/04.jpg"/>
+    </Images>
+    <Promo>Manual</Promo>
+    <PromoManualOptions>
+      <Item>
+        <Bid>6</Bid>
+        <DailyLimit>300</DailyLimit>
+      </Item>
+    </PromoManualOptions>
+  </Ad>
 
 
 
